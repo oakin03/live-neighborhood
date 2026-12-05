@@ -1,0 +1,15 @@
+{
+  "intervalMinutes": 10,
+  "voteDurationSeconds": 60,
+  "candidates": 3,
+  "selection": "weighted-random",
+  "allowLikeBoost": true,
+  "likeVoteWeight": 0.01,
+  "giftVoteWeightPerTier": [0, 1, 3, 10, 30, 100],
+  "minVotesToSwitch": 5,
+  "cooldownSameConcept": 1,
+  "retryMinutesOnInsufficient": 5,
+  "countdownSeconds": 10,
+  "resultSeconds": 6,
+  "minEnabledConcepts": 2
+}

@@ -1,0 +1,71 @@
+{
+  "name": "live-neighborhood",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "İnteraktif canlı yayın oyunu — Halay konsepti (TikTok / YouTube / Mock)",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build:web": "tsx tools/build-web.ts",
+    "dev": "npm run build:web && tsx src/server.ts --mock",
+    "start": "npm run build:web && tsx src/server.ts",
+    "build": "npm run typecheck && npm run build:web",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit && tsc -p tsconfig.panel.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "storm": "tsx tools/mock-storm.ts",
+    "atlas-pack": "tsx tools/atlas-pack.ts",
+    "audio:build": "tsx tools/audio/build.ts",
+    "seed-stats": "tsx tools/seed-stats.ts",
+    "test:unit": "vitest run --exclude \"tests/integration/**\"",
+    "test:integration": "vitest run tests/integration",
+    "coverage": "vitest run --coverage",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check .",
+    "watchdog": "tsx tools/watchdog.ts",
+    "watchdog:mock": "tsx tools/watchdog.ts --mock"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@googleapis/youtube": "^40.1.0",
+    "@preact/signals": "^2.11.4",
+    "better-sqlite3": "^13.2.0",
+    "fastify": "^5.12.8",
+    "gsap": "^3.15.1",
+    "howler": "^2.2.4",
+    "lucide-preact": "^1.83.0",
+    "obs-websocket-js": "^5.0.8",
+    "pixi-filters": "^6.1.5",
+    "pixi.js": "^8.23.0",
+    "preact": "^11.2.0",
+    "qrcode-generator": "^2.0.4",
+    "tiktok-live-connector": "^2.5.0",
+    "tsx": "^4.23.15",
+    "uplot": "^1.6.32",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/howler": "^2.2.13",
+    "@types/node": "^26.6.11",
+    "@types/pngjs": "^6.0.5",
+    "@types/ws": "^8.18.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "esbuild": "^0.28.2",
+    "ffmpeg-static": "^5.3.0",
+    "playwright-core": "^1.65.1",
+    "pngjs": "^7.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "better-sqlite3@13.2.0": true,
+    "esbuild@0.28.2": true
+  }
+}

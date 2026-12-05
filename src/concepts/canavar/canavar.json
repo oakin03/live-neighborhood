@@ -1,0 +1,156 @@
+{
+  "displayName": "Canavar Yuvası",
+  "cornerName": "Canavar Yuvası",
+  "joinKeywords": ["canavar", "yuva", "besle", "canavarr", "yuvaya"],
+  "leadRoleName": "Yuva Bekçisi",
+  "rankNames": {
+    "seyirci": "Meraklı Komşu",
+    "oyuncu": "Mama Taşıyan",
+    "usta": "Bakıcı",
+    "aday": "Bekçi Adayı",
+    "lider": "Baş Bakıcı"
+  },
+  "roles": [
+    {
+      "id": "bekci",
+      "name": "Yuva Bekçisi",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk). Canavarın sırtına biner, taç takar.",
+      "single": true
+    },
+    {
+      "id": "kucak",
+      "name": "Kucaklanan",
+      "description": "K2 hediyesiyle canavar o izleyicinin çocuğuna ~8 sn sarılır (adı kalpte)",
+      "single": false
+    },
+    {
+      "id": "oyuncakci",
+      "name": "Oyuncakçı",
+      "description": "K3 hediyesiyle yuvaya adının yazdığı kalıcı bir oyuncak konur",
+      "single": false
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → canavarı besle!",
+    "❤️ {kalan} mama kaldı → canavar büyüyor!",
+    "💬 \"canavar\" yaz, yuvaya gel",
+    "❤️ Her beğeni bir lokma: hep birlikte büyütüyoruz!"
+  ],
+  "ctaNext": "🥚 {mama} mama daha → {asama}!",
+  "ctaMax": "🌟 {ad} EFSANE oldu! Beslemeye devam: ziyafet!",
+  "stages": [
+    { "id": "yumurta", "name": "Yumurta", "food": 0 },
+    { "id": "yavru", "name": "Yavru", "food": 500 },
+    { "id": "minik", "name": "Minik", "food": 4000 },
+    { "id": "genc", "name": "Genç", "food": 15000 },
+    { "id": "koca", "name": "Koca", "food": 40000 },
+    { "id": "muhtesem", "name": "Muhteşem", "food": 100000 },
+    { "id": "efsane", "name": "Efsane", "food": 250000 }
+  ],
+  "polls": [
+    {
+      "stage": 1,
+      "trait": "isim",
+      "title": "İSMİNİ SEÇ!",
+      "options": [
+        { "id": "pofuduk", "name": "Pofuduk", "words": ["pofuduk"] },
+        { "id": "boncuk", "name": "Boncuk", "words": ["boncuk"] },
+        { "id": "fistik", "name": "Fıstık", "words": ["fistik", "fıstık"] },
+        { "id": "lokum", "name": "Lokum", "words": ["lokum"] }
+      ]
+    },
+    {
+      "stage": 2,
+      "trait": "renk",
+      "title": "RENGİNİ SEÇ!",
+      "options": [
+        { "id": "lila", "name": "Lila", "words": ["lila", "mor"] },
+        { "id": "nane", "name": "Nane", "words": ["nane", "yesil", "yeşil"] },
+        { "id": "seftali", "name": "Şeftali", "words": ["seftali", "şeftali", "pembe"] },
+        { "id": "mavi", "name": "Gök Mavisi", "words": ["mavi", "gok", "gök"] }
+      ]
+    },
+    {
+      "stage": 3,
+      "trait": "boynuz",
+      "title": "BOYNUZUNU SEÇ!",
+      "options": [
+        { "id": "kivrik", "name": "Kıvrık", "words": ["kivrik", "kıvrık"] },
+        { "id": "sivri", "name": "Sivri", "words": ["sivri"] },
+        { "id": "tomurcuk", "name": "Tomurcuk", "words": ["tomurcuk"] },
+        { "id": "dal", "name": "Dal", "words": ["dal", "dallı", "dalli"] }
+      ]
+    },
+    {
+      "stage": 4,
+      "trait": "element",
+      "title": "GÜCÜNÜ SEÇ!",
+      "options": [
+        { "id": "ates", "name": "Ateş", "words": ["ates", "ateş"] },
+        { "id": "su", "name": "Su", "words": ["su"] },
+        { "id": "orman", "name": "Orman", "words": ["orman"] }
+      ]
+    },
+    {
+      "stage": 5,
+      "trait": "kanat",
+      "title": "KANADINI SEÇ!",
+      "options": [
+        { "id": "tuy", "name": "Tüy", "words": ["tuy", "tüy"] },
+        { "id": "kelebek", "name": "Kelebek", "words": ["kelebek"] },
+        { "id": "yaprak", "name": "Yaprak", "words": ["yaprak"] }
+      ]
+    }
+  ],
+  "poll": { "seconds": 45, "startDelaySeconds": 7, "resumeDelaySeconds": 10 },
+  "name": "",
+  "food": {
+    "perLike": 1,
+    "maxLikesPerTick": 300,
+    "follow": 40,
+    "share": 25,
+    "gifts": { "1": 30, "2": 120, "3": 300, "4": 2500, "5": 6000 }
+  },
+  "mood": { "eatAtLikesPerSec": 1, "poutAfterSeconds": 30, "sleepAfterSeconds": 90, "fullAtLikesPerSec": 30 },
+  "missedAfterMinutes": 60,
+  "gifts": {
+    "1": { "label": "Meyve at (+30 mama)", "seconds": 0 },
+    "2": { "label": "Sevgi: canavar sarılır", "seconds": 8 },
+    "3": { "label": "Adına kalıcı oyuncak", "seconds": 0 },
+    "4": { "label": "Dev ziyafet (+2500 mama)", "seconds": 25 },
+    "5": { "label": "Yuva Bekçisi (10 dk)", "seconds": 600 }
+  },
+  "toys": {
+    "max": 6,
+    "cycle": ["top", "ucurtma", "ordek", "tef", "ayi", "topac"],
+    "names": {
+      "top": "Top",
+      "ucurtma": "Uçurtma",
+      "ordek": "Ördek",
+      "tef": "Tef",
+      "ayi": "Oyuncak ayı",
+      "topac": "Topaç"
+    }
+  },
+  "topFeeders": { "keep": 8, "show": 5, "streamShow": 3 },
+  "share": { "fireflies": 3, "seconds": 20 },
+  "saveEveryMs": 4000,
+  "texts": {
+    "stageUp": "🎉 Canavarımız büyüdü! Artık {asama}!",
+    "hatch": "🥚 Yumurta çatladı! Canavarımız dünyaya geldi!",
+    "pollStart": "🗳️ {baslik} 45 sn: seçeneğin adını yaz ({secenekler})",
+    "pollEnd": "✨ Mahalle seçti: {secim}!",
+    "named": "💛 Canavarımızın adı artık {ad}!",
+    "missed": "🎉 {ad} ile yine buluştuk! {sure} olmuştu",
+    "missedNoName": "🎉 Yine buluştuk! {sure} olmuştu",
+    "fruit": "🍎 @{nick} meyve attı: ham!",
+    "hug": "💞 {ad} @{nick}'e sarıldı!",
+    "toy": "🧸 @{nick} yuvaya {oyuncak} getirdi!",
+    "feast": "🍉 @{nick} DEV ZİYAFET verdi! Herkes sofraya!",
+    "bekci": "👑 @{nick} 10 dakika YUVA BEKÇİSİ!",
+    "share": "✨ @{nick} paylaştı: hapşu! 3 ateşböceği misafir geldi!",
+    "scarf": "🧣 @{nick}'e atkı!",
+    "rain": "🍰 Mama yağmuru! Canavar ziyafette!",
+    "defaultName": "Canavarımız"
+  }
+}

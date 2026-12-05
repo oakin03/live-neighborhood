@@ -1,0 +1,96 @@
+{
+  "$doc": "docs/ses-tasarimi.md — music/sfx: bugünkü AudioManager uyumluluğu (düz harita); sounds: Phase 2 ses yönetmeni meta verisi",
+  "version": 1,
+  "music": {
+    "loop": "music/meydan-normal.ogg"
+  },
+  "sfx": {
+    "goal": "../common/goal.ogg",
+    "gift1": "../common/gift-1.ogg",
+    "gift2": "../common/gift-2.ogg",
+    "gift3": "../common/gift-3.ogg",
+    "gift4": "../common/gift-4.ogg",
+    "gift5": "../common/gift-5.ogg",
+    "countdown": "../common/vote-tick-01.ogg",
+    "announce": "../common/announce.ogg",
+    "firework": "../common/firework-01.ogg",
+    "whoosh": "../common/whoosh.ogg"
+  },
+  "tempoVariants": {
+    "$note": "Beğeni hızına göre döngü DEĞİŞTİR (rate ile perde kaydırma yerine). Geçiş: ölçü başında 1,5 sn çapraz geçiş. Histerezis ile.",
+    "variants": [
+      {
+        "key": "music_agir",
+        "bpm": 96,
+        "beatsPerBar": 4,
+        "below": 0.7
+      },
+      {
+        "key": "music_normal",
+        "bpm": 120,
+        "beatsPerBar": 2,
+        "from": 0.7,
+        "to": 1.35
+      },
+      {
+        "key": "music_coskulu",
+        "bpm": 150,
+        "beatsPerBar": 2,
+        "above": 1.35
+      }
+    ],
+    "hysteresis": 0.1,
+    "minDwellMs": 15000,
+    "crossfadeMs": 1500,
+    "start": "music_agir",
+    "maxRateNudge": 0
+  },
+  "sounds": {
+    "music_agir": {
+      "category": "music",
+      "variants": [
+        "music/meydan-agir.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        60000
+      ],
+      "lufs": -23,
+      "note": "ağır halay (96 BPM, 4/4) — düşük beğeni hızında / köşe açılışında"
+    },
+    "music_normal": {
+      "category": "music",
+      "variants": [
+        "music/meydan-normal.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        48000
+      ],
+      "lufs": -23,
+      "note": "normal halay (120 BPM, 2/4) — varsayılan döngü"
+    },
+    "music_coskulu": {
+      "category": "music",
+      "variants": [
+        "music/meydan-coskulu.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        51200
+      ],
+      "lufs": -23,
+      "note": "coşkulu halay (150 BPM) — yüksek beğeni hızında"
+    }
+  },
+  "shared": "Ortak olay sesleri: ../common/manifest.json"
+}

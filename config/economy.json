@@ -1,0 +1,66 @@
+{
+  "likeBatchSize": 10,
+  "pointsPerLikeBatch": 1,
+  "joinPoints": 1,
+  "followPoints": 15,
+  "sharePoints": 10,
+  "memberPoints": 50,
+  "giftTiers": [
+    { "tier": 1, "minUnits": 1, "pointsPerUnit": 5 },
+    { "tier": 2, "minUnits": 10, "pointsPerUnit": 4 },
+    { "tier": 3, "minUnits": 100, "pointsPerUnit": 3 },
+    { "tier": 4, "minUnits": 1000, "pointsPerUnit": 2.5 },
+    { "tier": 5, "minUnits": 10000, "pointsPerUnit": 2 }
+  ],
+  "youtubeSuperChatTRYToUnits": 1.0,
+  "currencyToTRY": { "TRY": 1, "USD": 40, "EUR": 46, "GBP": 53 },
+  "communityLikeGoals": [1000, 2500, 5000, 10000, 25000, 50000, 100000],
+  "goalAfterLastMultiplier": 2,
+  "likeRateWindowSeconds": 10,
+  "likeRainThresholdPerSec": 30,
+  "likeRainReleasePerSec": 20,
+  "leadRoleWindowMinutes": 10,
+  "leadRoleMinPoints": 5,
+  "leadRoleCheckSeconds": 5,
+  "legendHighlightSeconds": 60,
+  "rankBasis": "session",
+  "ranks": [
+    { "id": "seyirci", "name": "Seyirci", "min": 0 },
+    { "id": "oyuncu", "name": "Oyuncu", "min": 20 },
+    { "id": "usta", "name": "Usta", "min": 150 },
+    { "id": "aday", "name": "Aday", "min": 800 },
+    { "id": "lider", "name": "Lider", "min": 3000 }
+  ],
+  "autoJoinOn": ["like", "gift", "follow", "share", "member"],
+  "energy": {
+    "perLike": 0.02,
+    "idleSecondsBeforeDecay": 30,
+    "decayPerSec": 0.02,
+    "specialMoveSeconds": 3
+  },
+  "stage": {
+    "recentActivitySeconds": 60,
+    "maxSwapsPerRecompute": 5
+  },
+  "share": { "glowSeconds": 5 },
+  "duel": {
+    "enabled": true,
+    "intervalMinutes": 5,
+    "durationSeconds": 60,
+    "teamNames": ["Turuncu", "Mor"],
+    "teamColors": ["#ff8c1a", "#9b59ff"],
+    "teamCommands": ["a", "b"],
+    "winnerBadge": "Düello Galibi"
+  },
+  "heartMaster": {
+    "topN": 3,
+    "honorTourSeconds": 45
+  },
+  "ctaRotateSeconds": 8,
+  "revenue": {
+    "diamondPerCoin": 0.5,
+    "usdPerDiamond": 0.005,
+    "tryPerUsd": 40,
+    "youtubeCreatorShare": 0.7
+  }
+}

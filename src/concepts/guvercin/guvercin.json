@@ -1,0 +1,86 @@
+{
+  "displayName": "Güvercinlik",
+  "cornerName": "Güvercinlik",
+  "joinKeywords": ["güvercin", "guvercin", "kuş", "kus", "yem", "gugu", "guguk"],
+  "leadRoleName": "Güvercin Ağası",
+  "rankNames": {
+    "seyirci": "Yavru",
+    "oyuncu": "Güvercin",
+    "usta": "Taklacı",
+    "aday": "Ağa Adayı",
+    "lider": "Ağa"
+  },
+  "roles": [
+    {
+      "id": "aga",
+      "name": "Güvercin Ağası",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk). Taçlı güvercin, sürünün en önünde uçar.",
+      "single": true
+    },
+    {
+      "id": "taklaci",
+      "name": "Taklacı",
+      "description": "K2 hediyesiyle güvercini gökte 10 sn takla gösterisi yapar (adı bantta)",
+      "single": false
+    },
+    {
+      "id": "hunkari",
+      "name": "Hünkari",
+      "description": "K3 hediyesiyle güvercinine kalıcı yelpaze kuyruk + nazar kolye",
+      "single": false
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → güvercinlere yem!",
+    "💬 \"güvercin\" yaz, çatıya kon",
+    "❤️ {kalan} beğeni kaldı → sürü havalansın!",
+    "💬 \"takla\" yaz → güvercinin takla atsın",
+    "❤️ {kalan} beğeni kaldı → yeni süs: {sus}!"
+  ],
+  "ctaAllDone": "❤️ {kalan} beğeni kaldı → sürü havalansın!",
+  "breeds": {
+    "weights": { "gri": 4, "beyaz": 2, "alaca": 2, "kelebek": 2, "taklaci": 2, "cakmakli": 2, "kara": 1 }
+  },
+  "flight": {
+    "takeoffAtLikesPerSec": 12,
+    "landBelowLikesPerSec": 6,
+    "landAfterMs": 3000,
+    "goalShowSeconds": 14,
+    "minFlyMs": 6000
+  },
+  "appetite": { "fullAtLikesPerSec": 10 },
+  "takla": { "cooldownSeconds": 20, "seconds": 3 },
+  "personal": { "pollMs": 1000, "saveEveryMs": 4000 },
+  "upgrades": [
+    { "id": "tunek", "name": "Yeni tünekler" },
+    { "id": "saksi", "name": "Çiçekli saksılar" },
+    { "id": "yemlik", "name": "Yemlik ve suluk" },
+    { "id": "fener", "name": "Renkli fenerler" },
+    { "id": "bayrak", "name": "Mahalle bayrağı" },
+    { "id": "ruzgar", "name": "Rüzgâr gülü" },
+    { "id": "kat", "name": "Büyük kümes katı" },
+    { "id": "flama", "name": "Renkli flamalar" },
+    { "id": "cay", "name": "Çatı çay köşesi" }
+  ],
+  "gifts": {
+    "1": { "label": "Bir avuç yem (8 sn)", "seconds": 8 },
+    "2": { "label": "Takla şovu (10 sn)", "seconds": 10 },
+    "3": { "label": "Kalıcı Hünkari tüy", "seconds": 0 },
+    "4": { "label": "Gökte kalp (20 sn)", "seconds": 20 },
+    "5": { "label": "Güvercin Ağası", "seconds": 600 }
+  },
+  "share": { "guestCount": 3, "guestSeconds": 20, "glowSeconds": 6 },
+  "texts": {
+    "remember": "🕊️ @{nick}'in güvercini çatıya geri döndü!",
+    "upgrade": "✨ Güvercinliğe yeni süs: {ad}!",
+    "allDone": "🎉 Güvercinlik şenlikte! Sürü bayram uçuşunda!",
+    "formation": "🕊️ Sürü havalandı: {duzen} uçuşu!",
+    "rain": "🌪️ Büyük uçuş! Bütün sürü gökte dans ediyor!",
+    "takla": "🌀 @{nick}'in güvercini taklacı gösterisinde!",
+    "fancy": "🪶 @{nick}'in güvercini artık Hünkari kuyruklu, nazar kolyeli!",
+    "show": "💖 @{nick} sürü gösterisini başlattı: gökte kalp!",
+    "aga": "👑 @{nick} 10 dakika GÜVERCİN AĞASI!",
+    "ring": "💛 @{nick}'in güvercinine altın halka!",
+    "share": "✨ @{nick} paylaştı: uzaktan 3 misafir güvercin geldi!"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "displayName": "Yılbaşı Gökyüzü",
+  "cornerName": "Yılbaşı Gökyüzü",
+  "joinKeywords": ["yılbaşı", "yilbasi", "fişek", "fisek", "kutla"],
+  "leadRoleName": "Yılın Komşusu",
+  "rankNames": {
+    "seyirci": "Pencereden Bakan",
+    "oyuncu": "Maytapçı",
+    "usta": "Fişekçi Usta",
+    "aday": "Yılın Komşusu Adayı",
+    "lider": "Gökyüzü Ustası"
+  },
+  "roles": [
+    {
+      "id": "yilinKomsusu",
+      "name": "Yılın Komşusu",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk). Gece yarısı şovunda adı havai fişekle gökyüzüne yazılır.",
+      "single": true
+    },
+    {
+      "id": "maytapci",
+      "name": "Maytapçı",
+      "description": "K1 hediyesiyle fişeği 20 sn maytap gibi ışıl ışıl parlar",
+      "single": false
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → geri sayım hızlansın!",
+    "💬 \"fişek\" yaz, fişeğin rafa dizilsin",
+    "❤️ Beğeniler enerjiyi doldurur → mini şov!"
+  ],
+  "ctaCountdown": "🎆 Gece yarısına {sure}…",
+  "ctaSync": "❤️ Ekrana dokun → gökyüzü şenlensin!",
+  "round": {
+    "minutes": 4,
+    "minMinutes": 1.5,
+    "countSeconds": 10,
+    "finaleSeconds": 26,
+    "likeMs": 40,
+    "maxBoostMsPerSec": 2500,
+    "maxLikesPerTick": 300
+  },
+  "energy": { "likesPerShow": 250, "rainMultiplier": 2, "minGapSeconds": 15, "rockets": 6 },
+  "flightMs": 4200,
+  "sparkSeconds": 20,
+  "show": { "seconds": 20, "rockets": 30 },
+  "guests": { "perShare": 3, "max": 9 },
+  "sync": { "timeZone": "Europe/Istanbul", "fromHour": 23, "afterMidnightMinutes": 10, "maxRoundFactor": 1.6 },
+  "finale": { "waveMs": 1300, "maxWaves": 14, "nameAtMs": 7000 },
+  "gifts": {
+    "1": { "label": "Maytap: fişeğin 20 sn ışıldar" },
+    "2": { "label": "Fişeğin hemen gökyüzüne" },
+    "3": { "label": "Kalıcı özel şekil (kalp/yıldız/harf)" },
+    "4": { "label": "Gökyüzü şovu (20 sn, 30 fişek)" },
+    "5": { "label": "Yılın Komşusu (10 dk)", "seconds": 600 }
+  },
+  "special": ["heart", "star", "initial"],
+  "saveEveryMs": 4000,
+  "texts": {
+    "launch": "🚀 @{nick} fişeğini ateşledi!",
+    "special": "✨ @{nick}'in fişeği artık {sekil} şeklinde patlayacak!",
+    "show": "🎆 @{nick} GÖKYÜZÜ ŞOVU başlattı!",
+    "komsu": "🏆 @{nick} 10 dakika YILIN KOMŞUSU!",
+    "mini": "✨ Enerji doldu: mini şov!",
+    "count": "⏰ Son 10 saniye! Hep birlikte sayıyoruz!",
+    "finale": "🎆 GECE YARISI! MUTLU YILLAR {mahalle}!",
+    "finaleYear": "🎆 MUTLU YILLAR {yil}! {mahalle}!",
+    "rain": "❄️ Kar ve ışık yağmuru! Geri sayım hızlandı!",
+    "newRound": "🌙 Yeni geri sayım başladı: fişeğini rafa diz!",
+    "syncOn": "🕛 Gerçek gece yarısına senkron: finale tam 00:00'da!",
+    "shapes": { "heart": "kalp", "star": "yıldız", "initial": "baş harf" }
+  }
+}

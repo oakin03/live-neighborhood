@@ -1,0 +1,87 @@
+{
+  "displayName": "Simitçi Fırını",
+  "cornerName": "Simitçi Fırını",
+  "joinKeywords": ["simit", "simitçi", "simitci", "fırın", "firin", "poğaça", "pogaca", "açma", "acma", "pide"],
+  "leadRoleName": "Usta Simitçi",
+  "rankNames": {
+    "seyirci": "Müşteri",
+    "oyuncu": "Çırak",
+    "usta": "Kalfa",
+    "aday": "Usta Adayı",
+    "lider": "Usta"
+  },
+  "roles": [
+    {
+      "id": "usta",
+      "name": "Usta Simitçi",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 ile 10 dk). Fırının başında, ustanın şapkasıyla durur.",
+      "single": true
+    },
+    {
+      "id": "cirak",
+      "name": "Çırak",
+      "description": "Fırına katılan her izleyici; önlük rengi ve şapkası anahtarından belirlenir, kalıcıdır",
+      "single": false
+    },
+    {
+      "id": "kalfa",
+      "name": "Altın Önlük",
+      "description": "K3 hediyesiyle kalıcı altın önlük + özel simit",
+      "single": false
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → hamur yoğrulsun!",
+    "💬 \"simit\" yaz, fırına çırak ol",
+    "❤️ {kalan} beğeni kaldı → yeni: {sus}!",
+    "💬 \"çay\" yaz → çay bardağın gelsin"
+  ],
+  "ctaAllDone": "❤️ {kalan} beğeni kaldı → fırın şenliği!",
+  "dough": {
+    "likesPerBatch": 24,
+    "maxLikesPerTick": 60,
+    "maxBatches": 6,
+    "shapeMs": 5000,
+    "bakeMs": 10000,
+    "outMs": 3000,
+    "festSpeed": 2,
+    "hotOutMs": 1500
+  },
+  "pieces": { "simit": 6, "pogaca": 4, "acma": 4, "pide": 2 },
+  "milestoneEvery": 100,
+  "cay": { "cooldownSeconds": 25, "seconds": 8 },
+  "personal": { "pollMs": 1000, "saveEveryMs": 4000 },
+  "upgrades": [
+    { "id": "susam", "name": "Susam kavanozu", "kind": "sus" },
+    { "id": "pogaca", "name": "Poğaça tepsisi", "kind": "urun" },
+    { "id": "goz2", "name": "İkinci fırın gözü", "kind": "sus" },
+    { "id": "araba", "name": "Simit arabası", "kind": "sus" },
+    { "id": "acma", "name": "Açma tepsisi", "kind": "urun" },
+    { "id": "tabela", "name": "Fırın tabelası", "kind": "sus" },
+    { "id": "pide", "name": "Pide küreği", "kind": "urun" },
+    { "id": "cay", "name": "Çay ocağı", "kind": "sus" },
+    { "id": "tente", "name": "Renkli tente", "kind": "sus" }
+  ],
+  "productNames": { "simit": "Simit", "pogaca": "Poğaça", "acma": "Açma", "pide": "Pide" },
+  "gifts": {
+    "1": { "label": "Susam serp (+2 simit)", "seconds": 8 },
+    "2": { "label": "Sıcak tepsi hemen pişer", "seconds": 0 },
+    "3": { "label": "Kalıcı altın önlük", "seconds": 0 },
+    "4": { "label": "Fırın şenliği (20 sn)", "seconds": 20 },
+    "5": { "label": "Usta Simitçi (10 dk)", "seconds": 600 }
+  },
+  "share": { "guestCount": 3, "guestSeconds": 20, "glowSeconds": 6 },
+  "texts": {
+    "remember": "🥯 @{nick} fırına geri döndü!",
+    "upgrade": "✨ Fırına yeni: {ad}!",
+    "allDone": "🎉 Fırın tam kadro! Her şey açıldı!",
+    "milestone": "🥯 Mahalleye {n} ürün dağıtıldı!",
+    "susam": "🌾 @{nick} susam serpti: bir sonraki tepsi +2 simit!",
+    "hot": "🔥 @{nick}'in sıcak tepsisi hemen pişti!",
+    "special": "🥇 @{nick} artık altın önlüklü, özel simitli!",
+    "fest": "🎉 @{nick} fırın şenliğini başlattı: 20 sn çifte hız!",
+    "usta": "👑 @{nick} 10 dakika USTA SİMİTÇİ!",
+    "badge": "🎀 @{nick}'e fırın rozeti!",
+    "share": "✨ @{nick} paylaştı: 3 misafir müşteri geldi!"
+  }
+}

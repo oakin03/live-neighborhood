@@ -1,0 +1,208 @@
+{
+  "$doc": "docs/ses-tasarimi.md — music/sfx: bugünkü AudioManager uyumluluğu (düz harita); sounds: Phase 2 ses yönetmeni meta verisi",
+  "version": 1,
+  "music": {
+    "loop": "music/canavar-yuvasi.ogg"
+  },
+  "sfx": {
+    "goal": "../common/goal.ogg",
+    "gift1": "../common/gift-1.ogg",
+    "gift2": "../common/gift-2.ogg",
+    "gift3": "../common/gift-3.ogg",
+    "gift4": "../common/gift-4.ogg",
+    "gift5": "../common/gift-5.ogg",
+    "countdown": "../common/vote-tick-01.ogg",
+    "announce": "../common/announce.ogg",
+    "whoosh": "../common/whoosh.ogg"
+  },
+  "sounds": {
+    "music": {
+      "category": "music",
+      "variants": [
+        "music/canavar-yuvasi.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        48000
+      ],
+      "lufs": -25,
+      "note": "zıp zıp oyunbaz fon (120 BPM, Do majör)"
+    },
+    "giggle": {
+      "category": "vocal",
+      "variants": [
+        "vokal/kikirdama-01.ogg",
+        "vokal/kikirdama-02.ogg",
+        "vokal/kikirdama-03.ogg",
+        "vokal/kikirdama-04.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 2500,
+      "maxPerMinute": 10,
+      "pitchJitter": 1,
+      "priority": 50,
+      "duckMusic": 0,
+      "group": "canavar-vokal",
+      "durationMs": [
+        923,
+        744,
+        1665,
+        1837
+      ],
+      "lufs": -19,
+      "note": "kıkırdama (sevgi hediyesi, oyuncak)"
+    },
+    "munch": {
+      "category": "vocal",
+      "variants": [
+        "vokal/hapur-01.ogg",
+        "vokal/hapur-02.ogg",
+        "vokal/hapur-03.ogg",
+        "vokal/hapur-04.ogg",
+        "vokal/hapur-05.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 3500,
+      "maxPerMinute": 8,
+      "pitchJitter": 1,
+      "priority": 35,
+      "duckMusic": 0,
+      "group": "canavar-vokal",
+      "durationMs": [
+        1294,
+        1294,
+        369,
+        125,
+        269
+      ],
+      "lufs": -20,
+      "note": "mama yeme \"hapur hupur\" (beğeni = mama)"
+    },
+    "burp": {
+      "category": "vocal",
+      "variants": [
+        "vokal/gegirme-01.ogg",
+        "vokal/gegirme-02.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 20000,
+      "maxPerMinute": 2,
+      "pitchJitter": 0.5,
+      "priority": 45,
+      "duckMusic": 0,
+      "group": "canavar-vokal",
+      "durationMs": [
+        694,
+        600
+      ],
+      "lufs": -20,
+      "note": "tatlı geğirme — ziyafet sonrası, NADİR"
+    },
+    "roar": {
+      "category": "vocal",
+      "variants": [
+        "vokal/kukreme-01.ogg",
+        "vokal/kukreme-02.ogg",
+        "vokal/kukreme-03.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 6000,
+      "maxPerMinute": 4,
+      "pitchJitter": 0.7,
+      "priority": 65,
+      "duckMusic": 3,
+      "group": "canavar-vokal",
+      "durationMs": [
+        856,
+        917,
+        932
+      ],
+      "lufs": -18,
+      "note": "mutlu kükreme (aşama atlama, büyük hediye)"
+    },
+    "yawn": {
+      "category": "vocal",
+      "variants": [
+        "vokal/esneme-01.ogg",
+        "vokal/esneme-02.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 30000,
+      "maxPerMinute": 2,
+      "pitchJitter": 0.5,
+      "priority": 40,
+      "duckMusic": 0,
+      "group": "canavar-vokal",
+      "durationMs": [
+        1719,
+        4156
+      ],
+      "lufs": -21,
+      "note": "uykulu esneme (uzun süre mama gelmezse)"
+    },
+    "sneeze": {
+      "category": "vocal",
+      "variants": [
+        "vokal/hapsirma-01.ogg",
+        "vokal/hapsirma-02.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 30000,
+      "maxPerMinute": 1,
+      "pitchJitter": 0.5,
+      "priority": 40,
+      "duckMusic": 0,
+      "group": "canavar-vokal",
+      "durationMs": [
+        853,
+        369
+      ],
+      "lufs": -20,
+      "note": "hapşırma (komik an, çok nadir)"
+    },
+    "hatch": {
+      "category": "celebrate",
+      "variants": [
+        "hatch.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 60000,
+      "maxPerMinute": 1,
+      "pitchJitter": 0,
+      "priority": 95,
+      "duckMusic": 6,
+      "durationMs": [
+        1995
+      ],
+      "lufs": -18,
+      "note": "yumurta çatladı (Yumurta → Yavru)"
+    },
+    "grow": {
+      "category": "celebrate",
+      "variants": [
+        "grow.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 20000,
+      "maxPerMinute": 2,
+      "pitchJitter": 0,
+      "priority": 90,
+      "duckMusic": 6,
+      "durationMs": [
+        2080
+      ],
+      "lufs": -17,
+      "note": "aşama atladı (büyüdü)"
+    }
+  },
+  "shared": "Ortak olay sesleri: ../common/manifest.json",
+  "groups": {
+    "canavar-vokal": {
+      "minGapMs": 1500,
+      "maxPerMinute": 20
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "name": "Bizim Mahalle",
+  "levels": [
+    { "name": "Yeni Sokak", "likes": 0 },
+    { "name": "Komşular", "likes": 10000 },
+    { "name": "Tanıdık Yüzler", "likes": 50000 },
+    { "name": "Canlı Mahalle", "likes": 150000 },
+    { "name": "Şenlikli Mahalle", "likes": 400000 },
+    { "name": "Meşhur Mahalle", "likes": 1000000 },
+    { "name": "Dillere Destan", "likes": 2500000 },
+    { "name": "Efsane Mahalle", "likes": 6000000 }
+  ],
+  "levelUpText": "🏘️ Mahalle seviye atladı: {ad}!",
+  "corners": {
+    "halay": { "name": "Meydan", "x": 0.62, "y": 0.3, "color": "#ff8a3d" },
+    "kedi": { "name": "Kedi Sokağı", "x": 0.24, "y": 0.78, "color": "#7ec8ff" },
+    "canavar": { "name": "Canavar Yuvası", "x": 0.8, "y": 0.72, "color": "#b98cf0" },
+    "mac": { "name": "Sokak Maçı", "x": 0.3, "y": 0.4, "color": "#5fcf6a" },
+    "guvercin": { "name": "Güvercinlik", "x": 0.84, "y": 0.22, "color": "#ef8fb4" },
+    "yilbasi": { "name": "Yılbaşı Gökyüzü", "x": 0.52, "y": 0.6, "color": "#f6d365" },
+    "simitci": { "name": "Simitçi Fırını", "x": 0.42, "y": 0.18, "color": "#e0a458" },
+    "kurbaga": { "name": "Kurbağa Korosu", "x": 0.14, "y": 0.5, "color": "#6fd0a0" },
+    "bostan": { "name": "Mahalle Bostanı", "x": 0.7, "y": 0.5, "color": "#e65f5c" }
+  }
+}

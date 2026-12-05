@@ -1,0 +1,206 @@
+@import 'tailwindcss' source(none);
+@import '../../../node_modules/uplot/dist/uPlot.min.css';
+@source './';
+
+@theme {
+  --font-sans: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, ui-monospace, monospace;
+
+  --color-page: #0b0c10;
+  --color-surface: #13151b;
+  --color-surface-2: #1a1d25;
+  --color-surface-3: #232733;
+  --color-line: rgb(255 255 255 / 0.07);
+  --color-line-strong: rgb(255 255 255 / 0.13);
+  --color-ink: #eceef3;
+  --color-ink-2: #a3a9b8;
+  --color-ink-3: #6f7686;
+
+  --color-accent: #8b7cf6;
+  --color-accent-strong: #7262ee;
+  --color-accent-soft: rgb(139 124 246 / 0.14);
+
+  --color-good: #0aac23;
+  --color-good-ink: #53c556;
+  --color-warn: #fbb315;
+  --color-serious: #f18a59;
+  --color-crit: #dc3c3d;
+  --color-crit-ink: #f07172;
+
+  --color-tiktok: #ff3b6b;
+  --color-youtube: #ff4433;
+  --color-mock: #8b93a7;
+
+  --color-s-likes: #e24d8b;
+  --color-s-viewers: #338ced;
+  --color-s-fps: #00a888;
+  --color-s-eps: #9887ef;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html,
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  ::selection {
+    background: var(--color-accent-soft);
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-surface-3) transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  input[type='range'] {
+    accent-color: var(--color-accent);
+  }
+}
+
+@layer components {
+  .card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    height: 2.125rem;
+    padding: 0 0.8rem;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 550;
+    white-space: nowrap;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-surface-2);
+    color: var(--color-ink);
+    transition: background-color 0.12s, border-color 0.12s, transform 0.06s;
+    cursor: pointer;
+    user-select: none;
+  }
+  .btn:hover:not(:disabled) {
+    background: var(--color-surface-3);
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: var(--color-accent-strong);
+    border-color: transparent;
+    color: #fff;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-accent);
+  }
+  .btn-danger {
+    background: rgb(220 60 61 / 0.14);
+    border-color: rgb(220 60 61 / 0.35);
+    color: var(--color-crit-ink);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: rgb(220 60 61 / 0.24);
+  }
+  .btn-sm {
+    height: 1.75rem;
+    padding: 0 0.6rem;
+    font-size: 12px;
+    border-radius: 7px;
+  }
+  .btn-ghost {
+    background: transparent;
+    border-color: transparent;
+    color: var(--color-ink-2);
+  }
+  .field {
+    height: 2.125rem;
+    border-radius: 9px;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-page);
+    color: var(--color-ink);
+    padding: 0 0.7rem;
+    font-size: 13px;
+    min-width: 0;
+  }
+  .field::placeholder {
+    color: var(--color-ink-3);
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px var(--color-accent-soft);
+  }
+  .bar-track {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--color-surface-3);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.45s ease-out;
+  }
+}
+
+/* uPlot: koyu tema ve ipucu kutusu */
+.uplot {
+  font-family: var(--font-sans);
+}
+.u-legend {
+  display: none;
+}
+.chart-tip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 5;
+  background: var(--color-surface-3);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--color-ink);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.35);
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+.pulse-soft {
+  animation: pulse-soft 1.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse-soft {
+    animation: none;
+  }
+  .bar-fill {
+    transition: none;
+  }
+}

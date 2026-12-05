@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-*
+data/youtube-token.json
+web/overlay/dist/
+web/overlay/.generated/
+dist/
+*.log
+coverage/
+data/remote-token.txt
+data/logs/
+
+# yerel çalışma dosyaları (depoya girmez)
+data/
+docs/screenshots/
+.tmp-*
+*.pem
+*.key
+*secret*
+*token*.json
+!src/**/*token*.ts

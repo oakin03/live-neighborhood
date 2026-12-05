@@ -1,0 +1,117 @@
+{
+  "displayName": "Sokak Maçı",
+  "cornerName": "Sokak Maçı",
+  "joinKeywords": ["maç", "mac", "top", "futbol", "maça", "maca"],
+  "leadRoleName": "Maçın Adamı",
+  "rankNames": {
+    "seyirci": "Yedek",
+    "oyuncu": "Oyuncu",
+    "usta": "As oyuncu",
+    "aday": "Kaptan adayı",
+    "lider": "Efsane"
+  },
+  "roles": [
+    {
+      "id": "macinAdami",
+      "name": "Maçın Adamı",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk boyunca).",
+      "single": true
+    },
+    {
+      "id": "kaptan",
+      "name": "Kaptan",
+      "description": "K4 hediyesiyle maç sonuna kadar takımının kaptanı (pazubant); beğenileri çift sayılır.",
+      "single": false
+    },
+    { "id": "penaltici", "name": "Penaltıcı", "description": "K3 hediyesiyle penaltıyı kendisi atar.", "single": false }
+  ],
+  "teams": [
+    {
+      "name": "Turuncu Kaplanlar",
+      "short": "TURUNCU",
+      "color": "#ff8a3d",
+      "trim": "#fff1d0",
+      "keywords": ["turuncu", "kaplan", "kaplanlar", "turuncular", "turuncu takım"]
+    },
+    {
+      "name": "Mor Şimşekler",
+      "short": "MOR",
+      "color": "#9b6bff",
+      "trim": "#e8dcff",
+      "keywords": ["mor", "şimşek", "simsek", "şimşekler", "simsekler", "morlar", "mor takım"]
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → takımına güç!",
+    "💬 \"turuncu\" ya da \"mor\" yaz, takımını seç",
+    "⏱️ {durum}",
+    "⚽ Beğeniler topu rakip kaleye iter!",
+    "💬 \"maç\" yaz, sahaya çık!"
+  ],
+  "match": {
+    "halfSeconds": 90,
+    "halftimeSeconds": 8,
+    "kickoffSeconds": 3,
+    "goalSeconds": 4.5,
+    "endSeconds": 12,
+    "nextSeconds": 12,
+    "firstMatchDelaySeconds": 5,
+    "goldenGoalSeconds": 30,
+    "goldenIntroSeconds": 3,
+    "lastMinuteSeconds": 30
+  },
+  "physics": {
+    "rateTauSeconds": 1.5,
+    "pressureTauSeconds": 0.8,
+    "softRate": 6,
+    "maxSpeed": 0.27,
+    "boxU": 0.8,
+    "chanceSeconds": 2.2,
+    "shotSeconds": 1.1,
+    "shotCooldownSeconds": 2.5,
+    "clearU": 0.4,
+    "anonymousShare": 0.5,
+    "youtubeChatLikes": 8,
+    "youtubeChatGapSeconds": 5
+  },
+  "keeper": { "saveFactor": 1.35, "saveBias": 2 },
+  "comeback": { "goalGap": 2, "multiplier": 1.3 },
+  "lastMinute": { "speedMultiplier": 1.4 },
+  "switchCooldownSeconds": 30,
+  "gifts": {
+    "1": { "label": "Tezahürat (8 sn güç)", "seconds": 8, "rate": 6 },
+    "2": { "label": "Korner (duran top)", "seconds": 2.5, "attackMultiplier": 1.3 },
+    "3": { "label": "Penaltıcı olursun", "seconds": 6, "shotSeconds": 1.6, "attackFactor": 1.5, "attackBias": 5 },
+    "4": { "label": "Kaptanlık + güç", "seconds": 20, "rate": 12, "captainLikeMultiplier": 2 },
+    "5": { "label": "Maçın Adamı + tekrar", "seconds": 600, "showSeconds": 7 }
+  },
+  "share": { "boostSeconds": 5, "rate": 3, "maxFans": 24 },
+  "queueMax": 4,
+  "mvp": { "giftWeight": 40, "goalWeight": 30 },
+  "texts": {
+    "kickoff": "⚽ {a} – {b}: Maç başlıyor!",
+    "secondHalf": "⚽ İkinci yarı başladı! {skor}",
+    "goal": "⚽ GOL! @{nick} · {skor}",
+    "goalNoName": "⚽ GOL! {skor}",
+    "save": "🧤 Kurtarış! {takim} kalecisi geçit vermedi",
+    "penalty": "🎯 @{nick} penaltı noktasında! Beğeni → şut gücü",
+    "penaltyGoal": "🎯 Penaltı GOL! @{nick} ({sut} ≥ {kaleci})",
+    "penaltySave": "🧤 Penaltı kurtarıldı! ({sut} < {kaleci})",
+    "corner": "🚩 Korner: {takim}! (@{nick})",
+    "captain": "⭐ @{nick} artık {takim} kaptanı! Beğenileri çift sayılır",
+    "cheer": "📣 @{nick}: {takim} tribünü coştu! (8 sn güç)",
+    "show": "🎬 @{nick}: Final şov! 10 dk Maçın Adamı",
+    "halftime": "⏸️ Devre arası: {skor}",
+    "lastMinute": "⏱️ Son {sure} saniye! Top daha hızlı",
+    "comeback": "🔥 {takim} geride: taraftar desteği +%30",
+    "golden": "⚡ Berabere! Altın gol: ilk gol maçı bitirir",
+    "win": "🏆 Maç bitti: {takim} galip! {skor}",
+    "draw": "🤝 Maç berabere bitti: {skor}",
+    "mvp": "🌟 Maçın yıldızı: @{nick}",
+    "share": "📣 @{nick} taraftar getirdi: {takim} tribünü büyüdü!",
+    "next": "Sonraki maç",
+    "statusPlay": "{dakika}' · {skor} · beğenin topu iter",
+    "statusLast": "Son {sure} sn! {skor} · her beğeni sayar",
+    "statusIdle": "Sıradaki maç birazdan · \"turuncu\" ya da \"mor\" yaz"
+  }
+}

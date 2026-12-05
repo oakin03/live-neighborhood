@@ -1,0 +1,49 @@
+{
+  "displayName": "Halay",
+  "cornerName": "Meydan",
+  "joinKeywords": ["halay", "h", "meydan"],
+  "leadRoleName": "Halay Başı",
+  "rankNames": {
+    "seyirci": "Seyirci",
+    "oyuncu": "Halaycı",
+    "usta": "Usta Halaycı",
+    "aday": "Halay Başı Adayı",
+    "lider": "Ağa"
+  },
+  "roles": [
+    { "id": "halayBasi", "name": "Halay Başı", "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk boyunca)", "single": true },
+    { "id": "davulcu", "name": "Davulcu", "description": "K3 hediyesi gönderen", "single": true },
+    { "id": "zurnaci", "name": "Zurnacı", "description": "K3 hediyesi gönderen (davulcudan sonraki)", "single": true },
+    { "id": "mendil", "name": "Mendil", "description": "K1 hediyesiyle kısa süre mendil sallar", "single": false }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → halay hızlansın",
+    "❤️ {kalan} beğeni kaldı → davul-zurna coşsun!",
+    "💬 \"halay\" yaz, halkaya katıl!",
+    "❤️ Beğeni at, enerjin dolsun, figür yap!"
+  ],
+  "figures": [
+    { "id": "govend", "name": "Govend", "tempo": 1.0, "step": "sway" },
+    { "id": "delilo", "name": "Delilo", "tempo": 1.15, "step": "bounce" },
+    { "id": "grani", "name": "Grani", "tempo": 1.3, "step": "shoulder" },
+    { "id": "agir", "name": "Ağır Halay", "tempo": 0.85, "step": "sway" },
+    { "id": "cepik", "name": "Çepik", "tempo": 1.45, "step": "clap" }
+  ],
+  "tempo": { "base": 0.8, "perLikePerSec": 0.012, "max": 2.2, "rainBoost": 0.25, "smoothing": 0.08 },
+  "gifts": {
+    "1": { "label": "Mendil sallama", "seconds": 8 },
+    "2": { "label": "Öne çıkıp figür", "seconds": 15 },
+    "3": { "label": "Davulcu / zurnacı olma", "seconds": 300 },
+    "4": { "label": "Gelin-damat girişi", "seconds": 25 },
+    "5": { "label": "Halay başı (10 dk)", "seconds": 600 }
+  },
+  "share": { "guestCount": 3, "guestSeconds": 20, "glowSeconds": 5 },
+  "texts": {
+    "goal": "🥁 Hedef tamam! Yeni figür: {figur}",
+    "drummer": "🥁 @{nick} artık DAVULCU!",
+    "zurna": "🎺 @{nick} artık ZURNACI!",
+    "wedding": "💍 @{nick} gelin ile damadı halaya getirdi!",
+    "lock": "👑 @{nick} 10 dakika HALAY BAŞI!",
+    "cosku": "🔥 Omuz omuza coşma!"
+  }
+}

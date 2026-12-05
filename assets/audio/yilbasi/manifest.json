@@ -1,0 +1,29 @@
+{
+  "$doc": "docs/ses-tasarimi.md — Yılbaşı Gökyüzü. Yeni dosya yok: patlamalar ortak (../common) havai fişek kayıtları; ıslık, kalabalık ve çan sahnede WebAudio sentezi (src/concepts/yilbasi/render/sounds.ts). Boştaki gökyüzü sessizdir (müzik yatağı yok).",
+  "version": 1,
+  "sfx": {
+    "boom": "../common/firework-01.ogg",
+    "tick": "../common/vote-tick-01.ogg",
+    "midnight": "../common/levelup.ogg"
+  },
+  "sounds": {
+    "boom": {
+      "category": "celebrate",
+      "variants": ["../common/firework-01.ogg", "../common/firework-02.ogg", "../common/firework-03.ogg"],
+      "gain": 0.85,
+      "minIntervalMs": 280,
+      "maxPerMinute": 45,
+      "pitchJitter": 1.5,
+      "priority": 45,
+      "duckMusic": 0,
+      "group": "yilbasi-fisek",
+      "durationMs": [2315, 2315, 2315],
+      "lufs": -18,
+      "note": "havai fişek patlaması — finalde dalga başına birkaç tane; grup tavanı finali sınırlar (yüksek ama bıktırmaz)"
+    }
+  },
+  "groups": {
+    "yilbasi-fisek": { "minGapMs": 280, "maxPerMinute": 45 }
+  },
+  "shared": "Ortak olay sesleri: ../common/manifest.json (vote_tick, vote_tick_final, levelup, gift1..5, follow, share)"
+}

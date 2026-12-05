@@ -1,0 +1,79 @@
+{
+  "displayName": "Mahalle Bostanı",
+  "cornerName": "Mahalle Bostanı",
+  "joinKeywords": ["bostan", "bahçe", "bahce", "fide", "çiçek", "cicek", "tohum", "sebze"],
+  "leadRoleName": "Bostan Ağası",
+  "rankNames": {
+    "seyirci": "Tohum",
+    "oyuncu": "Fide",
+    "usta": "Bahçıvan",
+    "aday": "Ağa Adayı",
+    "lider": "Bostan Ağası"
+  },
+  "roles": [
+    {
+      "id": "aga",
+      "name": "Bostan Ağası",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk). Hasır şapkası tarhında durur.",
+      "single": true
+    },
+    {
+      "id": "ozel",
+      "name": "Özel Çiçek",
+      "description": "K3 hediyesiyle tarhında kalıcı özel çiçek (gül, lale, menekşe ya da nergis)",
+      "single": false
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → bostan sulansın!",
+    "💬 \"bostan\" yaz, tarhını al",
+    "❤️ {kalan} beğeni kaldı → yeni süs: {sus}!",
+    "💬 \"sula\" yaz → tarhın bir yudum su içsin",
+    "❤️ {kalan} beğeni kaldı → bahçe büyüsün!"
+  ],
+  "ctaAllDone": "❤️ {kalan} beğeni kaldı → bahçe şenlensin!",
+  "growth": {
+    "stages": [0, 6, 20, 50],
+    "regrowTo": 20,
+    "likesPerGrowth": 1,
+    "communityLikesPerGrowth": 40,
+    "maxLikesPerTick": 60,
+    "fertilizerMultiplier": 2
+  },
+  "harvest": { "everyMinutes": 5, "commonBeds": 1 },
+  "water": { "fullAtLikesPerSec": 10 },
+  "chat": { "waterCooldownSeconds": 20, "waterGrowth": 1, "waterSeconds": 4 },
+  "personal": { "pollMs": 1000, "saveEveryMs": 4000 },
+  "upgrades": [
+    { "id": "cit", "name": "Ahşap çit" },
+    { "id": "korkuluk", "name": "Korkuluk" },
+    { "id": "kuyu", "name": "Taş kuyu" },
+    { "id": "ari", "name": "Arı kovanı" },
+    { "id": "sera", "name": "Küçük sera" },
+    { "id": "cardak", "name": "Asma çardağı" },
+    { "id": "fici", "name": "Yağmur fıçısı" },
+    { "id": "fener", "name": "Bostan fenerleri" },
+    { "id": "tezgah", "name": "Pazar tezgâhı" }
+  ],
+  "gifts": {
+    "1": { "label": "Can suyu: +4 büyüme", "seconds": 8, "growth": 4 },
+    "2": { "label": "Gübre: evre atla", "seconds": 60 },
+    "3": { "label": "Kalıcı özel çiçek", "seconds": 0 },
+    "4": { "label": "Kelebek şenliği", "seconds": 20 },
+    "5": { "label": "Bostan Ağası (10 dk)", "seconds": 600 }
+  },
+  "share": { "guestCount": 3, "guestSeconds": 20, "glowSeconds": 6 },
+  "texts": {
+    "remember": "🌱 @{nick}'in tarhı yeniden yeşerdi!",
+    "upgrade": "✨ Bostana yeni süs: {ad}!",
+    "allDone": "🎉 Bostan şenlikte! Her süs yerinde!",
+    "harvest": "🧺 Hasat zamanı! {n} sepet doldu · mahalle toplamı {toplam}",
+    "fert": "🌿 @{nick}'in tarhına gübre: bir evre büyüdü!",
+    "special": "🌸 @{nick}'in tarhında kalıcı {cicek} açtı!",
+    "fest": "🦋 @{nick} bahçe şenliğini başlattı: kelebek sürüsü!",
+    "aga": "👑 @{nick} 10 dakika BOSTAN AĞASI!",
+    "badge": "🏅 @{nick}'in tarhına kalıcı rozet!",
+    "share": "✨ @{nick} paylaştı: uzaktan 3 misafir kelebek geldi!"
+  },
+  "specialNames": { "gul": "gül", "lale": "lale", "menekse": "menekşe", "nergis": "nergis" }
+}

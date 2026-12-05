@@ -1,0 +1,18 @@
+{
+  "enabled": ["halay", "kedi", "canavar", "mac", "guvercin", "yilbasi", "simitci", "kurbaga", "bostan"],
+  "weights": { "halay": 1.0, "kedi": 1.0, "canavar": 1.0, "mac": 1.0, "guvercin": 1.0, "yilbasi": 1.0, "simitci": 1.0, "kurbaga": 1.0, "bostan": 1.0 },
+  "startWith": "halay",
+  "seasonal": { "yilbasi": { "from": "12-01", "to": "01-06" } },
+  "transition": { "closeMs": 2000, "holdMs": 3000, "openMs": 2000 },
+  "options": {
+    "halay": {},
+    "kedi": {},
+    "canavar": { "name": "" },
+    "mac": {},
+    "guvercin": {},
+    "yilbasi": {},
+    "simitci": {},
+    "kurbaga": {},
+    "bostan": {}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "waiting": "Bağlantı bekleniyor…",
+  "pause": "☕ Kısa mola — birazdan buradayım!",
+  "queue": "+{n} kişi sırada",
+  "leadAnnounce": "🎉 @{nick} yeni {rol}!",
+  "legend": "⭐ EFSANE: @{nick}",
+  "duelStart": "⚔️ Beğeni düellosu! {a} için \"{ca}\", {b} için \"{cb}\" yaz, ekrana dokun!",
+  "duelWin": "🏆 {takim} takımı kazandı! Rozetler dağıtıldı.",
+  "duelDraw": "🤝 Düello berabere!",
+  "honor": "❤️ Dünün Kalp Ustaları onur turunda!",
+  "voteTitle": "SIRADAKİ NE OLSUN? Yorumla numara yaz!",
+  "voteGiftNotice": "Oy ücretsiz: numara yaz. Beğeni/hediye de sabit oranla sayılır",
+  "transitionNext": "Sıradaki: {ad}!",
+  "likeBar": "❤️ {toplam} / {hedef}",
+  "leadLabel": "{rol}: @{nick}",
+  "giftLegendTitle": "Hediye şart değil · etkiler sabit, şans yok:"
+}

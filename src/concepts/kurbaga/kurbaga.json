@@ -1,0 +1,98 @@
+{
+  "displayName": "Kurbağa Korosu",
+  "cornerName": "Kurbağa Korosu",
+  "joinKeywords": ["kurbağa", "kurbaga", "koro"],
+  "leadRoleName": "Koro Şefi",
+  "rankNames": {
+    "seyirci": "Iribaş",
+    "oyuncu": "Kurbağa",
+    "usta": "Solist",
+    "aday": "Şef Adayı",
+    "lider": "Şef"
+  },
+  "roles": [
+    {
+      "id": "sef",
+      "name": "Koro Şefi",
+      "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk). Şef kürsüsünde sopayla koroyu yönetir.",
+      "single": true
+    },
+    {
+      "id": "solist",
+      "name": "Solist",
+      "description": "K1 hediyesiyle kurbağası ışık altında 3 notalık solo söyler",
+      "single": false
+    },
+    {
+      "id": "kolye",
+      "name": "Nota Kolyeli",
+      "description": "K3 hediyesiyle kurbağasına kalıcı altın nota kolyesi",
+      "single": false
+    }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → koro şarkı söylesin!",
+    "💬 \"kurbağa\" yaz, havuz kenarına zıpla",
+    "💬 \"vırak\" yaz → kurbağan bir nota söylesin",
+    "❤️ {kalan} beğeni kaldı → yeni koro öğesi: {oge}!",
+    "🎵 Sıradaki şarkı: {sarki}"
+  ],
+  "ctaAllDone": "❤️ {kalan} beğeni kaldı → koro yeni şarkıya geçsin!",
+  "tempo": {
+    "baseBpm": 62,
+    "bpmPerLikePerSec": 6,
+    "maxBpm": 132,
+    "singAboveLikesPerSec": 0.35,
+    "stopAfterMs": 3500
+  },
+  "music": {
+    "maxNotesPerMinute": 96,
+    "hardMaxNotesPerMinute": 150,
+    "chordEveryBeats": 8,
+    "maxChordSize": 3
+  },
+  "virak": { "cooldownSeconds": 9 },
+  "personal": { "saveEveryMs": 4000 },
+  "songs": [
+    { "id": "gece", "name": "Gece Türküsü", "steps": [0, 2, 3, 2, 4, 3, 2, 0, 2, 3, 4, 5, 4, 3, 2, 0] },
+    { "id": "ay", "name": "Ay Işığı", "steps": [4, -1, 3, 2, 3, -1, 2, 0, 2, 3, 4, 3, 2, -1, 0, -1] },
+    { "id": "cesme", "name": "Çeşme Başı", "steps": [0, 0, 2, 2, 3, 3, 2, -1, 4, 4, 3, 3, 2, 2, 0, -1] },
+    { "id": "nilufer", "name": "Nilüfer Valsi", "steps": [0, 2, 4, -1, 5, 4, 2, -1, 3, 4, 5, -1, 4, 2, 0, -1] },
+    { "id": "atesbocegi", "name": "Ateş Böceği Marşı", "steps": [3, 4, 5, 4, 3, 2, 3, -1, 5, 6, 7, 6, 5, 4, 3, -1] },
+    { "id": "buyuk", "name": "Büyük Koro", "steps": [0, 2, 3, 5, 3, 2, 3, 4, 5, 7, 5, 4, 3, 2, 0, -1] }
+  ],
+  "upgrades": [
+    { "id": "atesbocegi", "name": "Ateş böceği sürüsü" },
+    { "id": "fener", "name": "Nilüfer fenerleri" },
+    { "id": "kursu", "name": "Şef kürsüsü" },
+    { "id": "pano", "name": "Nota panosu" },
+    { "id": "isik", "name": "Sahne ışıkları" },
+    { "id": "cicek", "name": "Nilüfer çiçekleri" },
+    { "id": "cesme", "name": "Çeşme ışığı" },
+    { "id": "flama", "name": "Renkli flamalar" },
+    { "id": "tas", "name": "Büyük taş sahne" }
+  ],
+  "gifts": {
+    "1": { "label": "Solo nota (3 vırak)", "seconds": 6 },
+    "2": { "label": "Kanon dalgası (8 kurbağa)", "seconds": 5 },
+    "3": { "label": "Kalıcı altın nota kolyesi", "seconds": 0 },
+    "4": { "label": "Büyük konser (20 sn)", "seconds": 20 },
+    "5": { "label": "Koro Şefi (10 dk)", "seconds": 600 }
+  },
+  "wave": { "frogs": 8, "gapMs": 380, "passes": 2 },
+  "solo": { "notes": 3, "gapMs": 650 },
+  "share": { "guestCount": 3, "guestSeconds": 20, "glowSeconds": 6 },
+  "texts": {
+    "remember": "🐸 @{nick}'in kurbağası havuz kenarına geri döndü!",
+    "upgrade": "✨ Havuza yeni öğe: {ad}!",
+    "allDone": "🎉 Havuz şenlikte! Koro bayram şarkısında!",
+    "song": "🎵 Sıradaki şarkı: {sarki}",
+    "solo": "🎤 @{nick}'in kurbağası solo söylüyor!",
+    "wave": "🌊 @{nick} kanon dalgası başlattı: 8 kurbağa sırayla!",
+    "fancy": "📿 @{nick}'in kurbağasına altın nota kolyesi!",
+    "concert": "🎶 @{nick} büyük konseri başlattı: ateş böcekleri yağıyor!",
+    "sef": "👑 @{nick} 10 dakika KORO ŞEFİ!",
+    "badge": "⭐ @{nick}'in kurbağasına altın rozet!",
+    "share": "✨ @{nick} paylaştı: 3 misafir kurbağa geldi!"
+  }
+}

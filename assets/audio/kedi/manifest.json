@@ -1,0 +1,334 @@
+{
+  "$doc": "docs/ses-tasarimi.md — music/sfx: bugünkü AudioManager uyumluluğu (düz harita); sounds: Phase 2 ses yönetmeni meta verisi",
+  "version": 1,
+  "music": {
+    "loop": "music/kedi-bed-karisik.ogg"
+  },
+  "sfx": {
+    "goal": "../common/goal.ogg",
+    "gift1": "../common/gift-1.ogg",
+    "gift2": "../common/gift-2.ogg",
+    "gift3": "../common/gift-3.ogg",
+    "gift4": "../common/gift-4.ogg",
+    "gift5": "../common/gift-5.ogg",
+    "countdown": "../common/vote-tick-01.ogg",
+    "announce": "../common/announce.ogg",
+    "whoosh": "../common/whoosh.ogg",
+    "purr": "miyav/mirlama-02.ogg",
+    "crunch": "esya/mama-01.ogg",
+    "bell": "esya/can-01.ogg",
+    "pop": "esya/pit-01.ogg"
+  },
+  "layers": {
+    "$note": "Phase 2: ambience + ambience_breeze + music üçü birlikte döner (bed = hazır karışım, yalnızca uyumluluk)",
+    "always": [
+      "ambience",
+      "music"
+    ],
+    "optional": [
+      "ambience_breeze"
+    ],
+    "gains": {
+      "ambience_breeze": 0.8
+    }
+  },
+  "meowBudget": {
+    "$note": "Tüm \"kedi-vokal\" grubu için ortak bütçe",
+    "minGapMs": 3000,
+    "maxGapMsAtLowActivity": 6000,
+    "maxPerMinute": 16,
+    "group": "kedi-vokal",
+    "gapJitter": 0.15,
+    "noRepeat": true,
+    "perCatPitch": [
+      -2,
+      2
+    ],
+    "activityScaling": "gap = lerp(6000, 3000, aktiflik 0..1)"
+  },
+  "sounds": {
+    "music": {
+      "category": "music",
+      "variants": [
+        "music/kedi-sokagi.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        48000
+      ],
+      "lufs": -27,
+      "note": "sakin akustik fon (80 BPM, Fa majör) — halay değil"
+    },
+    "ambience": {
+      "category": "ambience",
+      "variants": [
+        "ambiyans/sokak.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        48000
+      ],
+      "lufs": -32,
+      "note": "sokak ambiyansı: kuşlar, hafif rüzgâr (her zaman çalar)"
+    },
+    "ambience_breeze": {
+      "category": "ambience",
+      "variants": [
+        "ambiyans/esinti.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        48000
+      ],
+      "lufs": -36,
+      "note": "isteğe bağlı ikinci katman: yumuşak esinti"
+    },
+    "bed": {
+      "category": "music",
+      "variants": [
+        "music/kedi-bed-karisik.ogg"
+      ],
+      "gain": 1,
+      "loop": true,
+      "priority": 100,
+      "duckMusic": 0,
+      "durationMs": [
+        48000
+      ],
+      "lufs": -26,
+      "note": "UYUMLULUK: ambiyans + müzik hazır karışım (bugünkü AudioManager tek döngü çalabildiği için music.loop)"
+    },
+    "miyav": {
+      "category": "vocal",
+      "variants": [
+        "miyav/miyav-01.ogg",
+        "miyav/miyav-02.ogg",
+        "miyav/miyav-03.ogg",
+        "miyav/miyav-04.ogg",
+        "miyav/miyav-05.ogg",
+        "miyav/miyav-06.ogg",
+        "miyav/miyav-07.ogg",
+        "miyav/miyav-08.ogg",
+        "miyav/miyav-09.ogg",
+        "miyav/miyav-10.ogg",
+        "miyav/miyav-11.ogg",
+        "miyav/miyav-12.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 3000,
+      "maxPerMinute": 14,
+      "pitchJitter": 1,
+      "priority": 45,
+      "duckMusic": 0,
+      "group": "kedi-vokal",
+      "durationMs": [
+        1545,
+        1520,
+        897,
+        755,
+        665,
+        680,
+        423,
+        552,
+        720,
+        1545,
+        1520,
+        665
+      ],
+      "lufs": -21,
+      "note": "yetişkin miyavlar (12 farklı; 3 tanesi perde kaydırılmış = farklı boy kedi). Kedi başına sabit perde + ±1 yarım ses jitter"
+    },
+    "miyav_yavru": {
+      "category": "vocal",
+      "variants": [
+        "miyav/yavru-01.ogg",
+        "miyav/yavru-02.ogg",
+        "miyav/yavru-03.ogg",
+        "miyav/yavru-04.ogg",
+        "miyav/yavru-05.ogg",
+        "miyav/yavru-06.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 3000,
+      "maxPerMinute": 10,
+      "pitchJitter": 0.7,
+      "priority": 45,
+      "duckMusic": 0,
+      "group": "kedi-vokal",
+      "durationMs": [
+        450,
+        465,
+        630,
+        670,
+        180,
+        200
+      ],
+      "lufs": -22,
+      "note": "yavru kedi miyavları"
+    },
+    "trill": {
+      "category": "vocal",
+      "variants": [
+        "miyav/trill-01.ogg",
+        "miyav/trill-02.ogg",
+        "miyav/trill-03.ogg",
+        "miyav/trill-04.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 3000,
+      "maxPerMinute": 8,
+      "pitchJitter": 0.7,
+      "priority": 40,
+      "duckMusic": 0,
+      "group": "kedi-vokal",
+      "durationMs": [
+        750,
+        860,
+        370,
+        887
+      ],
+      "lufs": -23,
+      "note": "mırıl-trill (selamlaşma, mutlu)"
+    },
+    "purr": {
+      "category": "vocal",
+      "variants": [
+        "miyav/mirlama-01.ogg",
+        "miyav/mirlama-02.ogg",
+        "miyav/mirlama-03.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 4000,
+      "maxPerMinute": 6,
+      "pitchJitter": 0.5,
+      "priority": 35,
+      "duckMusic": 0,
+      "group": "kedi-vokal",
+      "durationMs": [
+        2000,
+        1275,
+        2000
+      ],
+      "lufs": -25,
+      "note": "mırlama (sevilince / uyurken)"
+    },
+    "hiss": {
+      "category": "vocal",
+      "variants": [
+        "miyav/fiss-01.ogg",
+        "miyav/fiss-02.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 15000,
+      "maxPerMinute": 2,
+      "pitchJitter": 0.5,
+      "priority": 40,
+      "duckMusic": 0,
+      "group": "kedi-vokal",
+      "durationMs": [
+        744,
+        1200
+      ],
+      "lufs": -23,
+      "note": "\"fısss\" — nadir (yalnız oyun kavgası); asla saldırgan bağlamda değil"
+    },
+    "bell": {
+      "category": "foley",
+      "variants": [
+        "esya/can-01.ogg",
+        "esya/can-02.ogg",
+        "esya/can-03.ogg",
+        "esya/can-04.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1200,
+      "maxPerMinute": 12,
+      "pitchJitter": 1,
+      "priority": 30,
+      "duckMusic": 0,
+      "durationMs": [
+        330,
+        350,
+        505,
+        1255
+      ],
+      "lufs": -24,
+      "note": "tasma çanı (kedi koşunca / hediye tasması)"
+    },
+    "crunch": {
+      "category": "foley",
+      "variants": [
+        "esya/mama-01.ogg",
+        "esya/mama-02.ogg",
+        "esya/mama-03.ogg",
+        "esya/mama-04.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 2000,
+      "maxPerMinute": 8,
+      "pitchJitter": 1,
+      "priority": 30,
+      "duckMusic": 0,
+      "durationMs": [
+        850,
+        460,
+        415,
+        400
+      ],
+      "lufs": -24,
+      "note": "mama çıtırtısı"
+    },
+    "play": {
+      "category": "foley",
+      "variants": [
+        "esya/oyuncak-01.ogg",
+        "esya/oyuncak-02.ogg",
+        "esya/oyuncak-03.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1500,
+      "maxPerMinute": 10,
+      "pitchJitter": 1,
+      "priority": 30,
+      "duckMusic": 0,
+      "durationMs": [
+        780,
+        1070,
+        865
+      ],
+      "lufs": -24,
+      "note": "yumak/oyuncak hışırtısı-çıngırağı"
+    },
+    "pop": {
+      "category": "ui",
+      "variants": [
+        "esya/pit-01.ogg",
+        "esya/pit-02.ogg",
+        "esya/pit-03.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 2000,
+      "maxPerMinute": 10,
+      "pitchJitter": 1,
+      "priority": 25,
+      "duckMusic": 0,
+      "durationMs": [
+        330,
+        335,
+        340
+      ],
+      "lufs": -24,
+      "note": "yumuşak \"pıt\" (süs açılışı, ev konması)"
+    }
+  },
+  "shared": "Ortak olay sesleri: ../common/manifest.json"
+}

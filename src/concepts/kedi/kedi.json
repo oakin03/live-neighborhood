@@ -1,0 +1,70 @@
+{
+  "displayName": "Kedi Sokağı",
+  "cornerName": "Kedi Sokağı",
+  "joinKeywords": ["kedi", "miyav", "pisi", "miyaav", "pisipisi"],
+  "leadRoleName": "Sokağın Reisi",
+  "rankNames": {
+    "seyirci": "Yavru",
+    "oyuncu": "Sokak Kedisi",
+    "usta": "Mahalle Kedisi",
+    "aday": "Reis Adayı",
+    "lider": "Reis"
+  },
+  "roles": [
+    { "id": "reis", "name": "Sokağın Reisi", "description": "Son 10 dakikanın en yüksek puanlısı (veya K5 hediyesiyle 10 dk). Minik taçlı kedi, en önde.", "single": true },
+    { "id": "yumak", "name": "Yumakçı", "description": "K1 hediyesiyle kedisi ~8 sn yün yumağıyla oynar", "single": false },
+    { "id": "evSahibi", "name": "Ev Sahibi", "description": "K2 hediyesiyle sokağa adının yazdığı bir kedi evi konur", "single": false }
+  ],
+  "ctaTexts": [
+    "❤️ Ekrana dokun → kedilere mama!",
+    "💬 \"kedi\" yaz, sokağa bir kedi gelsin",
+    "❤️ {kalan} beğeni kaldı → yeni süs: {sus}!",
+    "❤️ Beğenilerin kendi kedini besler, büyütür!"
+  ],
+  "ctaAllDone": "❤️ {kalan} beğeni kaldı → sokak şenliği!",
+  "breeds": {
+    "weights": { "tekir": 3, "sarman": 3, "siyah": 2, "beyaz": 1, "smokin": 2, "ucrenkli": 2, "van": 1, "ankara": 1, "gri": 2 }
+  },
+  "tokluk": {
+    "thresholds": [0, 150, 600, 2000, 5000],
+    "youtubeChatPoints": 30,
+    "youtubeChatGapSeconds": 30,
+    "pollMs": 1000,
+    "saveEveryMs": 4000
+  },
+  "appetite": { "fullAtLikesPerSec": 40 },
+  "upgrades": [
+    { "id": "su", "name": "Su kabı" },
+    { "id": "mama", "name": "Mama kapları" },
+    { "id": "evler", "name": "Kedi evleri sırası" },
+    { "id": "agac", "name": "Tırmalama ağacı" },
+    { "id": "minder", "name": "Lamba dibine kedi minderi" },
+    { "id": "cicek", "name": "Çiçekli pencereler" },
+    { "id": "park", "name": "Kedi parkı köşesi" },
+    { "id": "fener", "name": "Renkli fenerler" },
+    { "id": "sepet", "name": "Güneşlenme sepetleri" },
+    { "id": "mural", "name": "Kedi duvar resmi" }
+  ],
+  "gifts": {
+    "1": { "label": "Yumak (8 sn)", "seconds": 8 },
+    "2": { "label": "Adına kedi evi", "seconds": 0 },
+    "3": { "label": "Cins seç + altın çan", "seconds": 60 },
+    "4": { "label": "Kedi parkı (25 sn)", "seconds": 25 },
+    "5": { "label": "Sokağın Reisi (10 dk)", "seconds": 600 }
+  },
+  "houses": { "max": 12 },
+  "share": { "guestCount": 3, "guestSeconds": 20, "glowSeconds": 6 },
+  "texts": {
+    "remember": "🐾 @{nick}'in kedisi seni hatırladı!",
+    "upgrade": "✨ Sokağa yeni süs: {ad}!",
+    "allDone": "🎉 Sokak şenliği! Kediler bayram ediyor!",
+    "rain": "🍖 Mama yağmuru! Bütün kediler koşuyor!",
+    "house": "🏠 @{nick} sokağa bir kedi evi kondurdu!",
+    "breedAsk": "🔔 @{nick}: 60 sn içinde \"cins sarman\" gibi yaz → kedinin cinsini seç!",
+    "breedSet": "🐱 @{nick}'in kedisi artık {cins}!",
+    "park": "🎪 @{nick} kedi parkını açtı! Herkes oyuna!",
+    "reis": "👑 @{nick} 10 dakika SOKAĞIN REİSİ!",
+    "grow": "🍗 @{nick}'in kedisi tombullaştı! Tokluk {seviye}/5",
+    "share": "✨ @{nick} paylaştı: 3 misafir yavru geldi!"
+  }
+}

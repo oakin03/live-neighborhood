@@ -1,0 +1,32 @@
+{
+  "timezone": "Europe/Istanbul",
+  "sessions": [
+    { "id": "hafta-ici-aksam", "days": ["pzt-per"], "start": "20:30", "end": "22:30" },
+    { "id": "cuma-gecesi", "days": ["cum"], "start": "21:00", "end": "23:30" },
+    { "id": "hafta-sonu", "days": ["cmt", "paz"], "start": "20:00", "end": "23:00" }
+  ],
+  "host": {
+    "reminderEveryMinutes": 15,
+    "reminders": [
+      "👋 Yeni gelenleri adıyla selamla (sesli veya yazılı)",
+      "🎤 Mahallede ne oluyor, 1 cümleyle anlat: hedef, lider, köşe",
+      "❤️ Beğeni hedefini hatırlat: \"hedefe az kaldı, ekrana dokunun\"",
+      "🙏 Son hediye/takip edenlere adıyla teşekkür et",
+      "💬 Bir soru sor: \"Sıradaki köşe hangisi olsun?\"",
+      "🔁 Yorumdaki komutları hatırlat: kendi nickinle karakter olmak için yaz"
+    ],
+    "idleWarnMinutes": 20,
+    "breakEveryMinutes": 90,
+    "maxSessionMinutes": 240,
+    "preSessionNoticeMinutes": 15,
+    "quickMessages": [
+      "👋 Hoş geldiniz! Ben buradayım, mahalleye katılmak için yorumda köşenin adını yazın",
+      "❤️ Hedefe az kaldı — ekrana dokunun, hep birlikte açalım!",
+      "🙏 Destekleyen herkese teşekkürler, isimlerinizi ekranda görüyorum!",
+      "🎁 Hediye şart değil: beğeni ve yorumla da oyundasınız",
+      "🗳️ Sıradaki köşeyi siz seçin — oylama birazdan!",
+      "☕ 2 dakikaya geliyorum, oyun açık kalıyor",
+      "🌙 Bu akşamlık bu kadar, yarın 20:30'da mahallede buluşalım!"
+    ]
+  }
+}

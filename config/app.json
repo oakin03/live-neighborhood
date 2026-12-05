@@ -1,0 +1,105 @@
+{
+  "platforms": ["tiktok"],
+  "tiktokUsername": "env:TIKTOK_USERNAME",
+  "host": "127.0.0.1",
+  "port": 3000,
+  "logLevel": "info",
+  "mock": {
+    "enabled": false,
+    "autoGenerate": true,
+    "maxMockUsers": 400,
+    "rates": {
+      "joinPerSec": 0.6,
+      "chatPerSec": 1.2,
+      "likePerSec": 4,
+      "likeBurstMax": 15,
+      "giftPerSec": 0.06,
+      "followPerSec": 0.04,
+      "sharePerSec": 0.03,
+      "viewersEverySec": 5
+    },
+    "giftTierWeights": [60, 25, 10, 4, 1],
+    "giftStreakChance": 0.5
+  },
+  "server": {
+    "tickHz": 20,
+    "broadcastHz": 10,
+    "panelBroadcastHz": 2,
+    "eventDrainPerTick": 1000,
+    "maxQueue": 20000,
+    "stageRecomputeSeconds": 2
+  },
+  "render": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "maxVisibleCharacters": 60,
+    "particleBudget": 300,
+    "quality": "medium",
+    "orientation": "vertical",
+    "fontFamily": "Arial, 'Segoe UI', 'DejaVu Sans', sans-serif",
+    "nickFontSize": 18,
+    "showAvatars": false,
+    "avatarMinTier": 3,
+    "announceSeconds": 5
+  },
+  "audio": {
+    "musicVolume": 0.6,
+    "sfxVolume": 0.8,
+    "muted": false
+  },
+  "tiktok": {
+    "signApiKey": "env:TIKTOK_SIGN_API_KEY",
+    "enableExtendedGiftInfo": true,
+    "processInitialData": false,
+    "giftDedupeWindowMs": 60000,
+    "reconnect": {
+      "initialDelayMs": 5000,
+      "maxDelayMs": 60000,
+      "factor": 2,
+      "offlineRetryMs": 30000
+    }
+  },
+  "youtube": {
+    "clientId": "env:YT_CLIENT_ID",
+    "clientSecret": "env:YT_CLIENT_SECRET",
+    "redirectPath": "/oauth/youtube/callback",
+    "tokenFile": "data/youtube-token.json",
+    "chatMode": "stream",
+    "streamListUrl": "https://youtube.googleapis.com/youtube/v3/liveChat/messages/stream",
+    "likePollSeconds": 25,
+    "broadcastRetrySeconds": 30,
+    "minPollIntervalMs": 2000,
+    "reconnect": {
+      "initialDelayMs": 5000,
+      "maxDelayMs": 60000,
+      "factor": 2
+    }
+  },
+  "persistence": {
+    "driver": "auto",
+    "dbFile": "data/halay.db",
+    "flushSeconds": 10
+  },
+  "panel": {
+    "allowMockWhenLive": false,
+    "recentParticipants": 50
+  },
+  "remote": {
+    "enabled": false,
+    "bindLan": true,
+    "token": "env:HALAY_REMOTE_TOKEN",
+    "trustLocalhost": true,
+    "cookieDays": 30
+  },
+  "obs": {
+    "enabled": false,
+    "url": "ws://127.0.0.1:4455",
+    "password": "env:OBS_PASSWORD",
+    "autoStart": false,
+    "autoStartRequireHostMinutes": 10,
+    "autoStopAtEnd": false,
+    "unattendedStopMinutes": 0,
+    "reconnectSeconds": 30
+  }
+}

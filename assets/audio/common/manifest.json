@@ -1,0 +1,505 @@
+{
+  "$doc": "docs/ses-tasarimi.md — music/sfx: bugünkü AudioManager uyumluluğu (düz harita); sounds: Phase 2 ses yönetmeni meta verisi",
+  "version": 1,
+  "sounds": {
+    "toast": {
+      "category": "ui",
+      "variants": [
+        "toast-01.ogg",
+        "toast-02.ogg",
+        "toast-03.ogg"
+      ],
+      "gain": 0.8,
+      "minIntervalMs": 900,
+      "maxPerMinute": 20,
+      "pitchJitter": 1,
+      "priority": 20,
+      "duckMusic": 0,
+      "group": "bildirim",
+      "durationMs": [
+        205,
+        100,
+        121
+      ],
+      "lufs": -22,
+      "note": "genel bildirim balonu (yorum komutu, küçük HUD mesajı)"
+    },
+    "join": {
+      "category": "ui",
+      "variants": [
+        "join-01.ogg",
+        "join-02.ogg",
+        "join-03.ogg"
+      ],
+      "gain": 0.6,
+      "minIntervalMs": 2500,
+      "maxPerMinute": 8,
+      "pitchJitter": 1.5,
+      "priority": 5,
+      "duckMusic": 0,
+      "group": "bildirim",
+      "durationMs": [
+        54,
+        66,
+        180
+      ],
+      "lufs": -26,
+      "note": "izleyici katıldı — EN SIK olay, en kısık ses; fırtınada çoğu düşer"
+    },
+    "follow": {
+      "category": "notify",
+      "variants": [
+        "follow-01.ogg",
+        "follow-02.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1500,
+      "maxPerMinute": 12,
+      "pitchJitter": 0.5,
+      "priority": 55,
+      "duckMusic": 0,
+      "group": "bildirim",
+      "durationMs": [
+        290,
+        320
+      ],
+      "lufs": -19,
+      "note": "takip — paylaşımdan ayrı ses (kalıcı bağlılık; yayıncı ayırt edebilsin)"
+    },
+    "share": {
+      "category": "notify",
+      "variants": [
+        "share-01.ogg",
+        "share-02.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1500,
+      "maxPerMinute": 12,
+      "pitchJitter": 0.5,
+      "priority": 50,
+      "duckMusic": 0,
+      "group": "bildirim",
+      "durationMs": [
+        212,
+        225
+      ],
+      "lufs": -19,
+      "note": "paylaşım — yukarı \"fırlatma\" sesi"
+    },
+    "gift1": {
+      "category": "celebrate",
+      "variants": [
+        "gift-1.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 350,
+      "maxPerMinute": 40,
+      "pitchJitter": 0,
+      "priority": 40,
+      "duckMusic": 0,
+      "group": "hediye",
+      "durationMs": [
+        1225
+      ],
+      "lufs": -20,
+      "note": "hediye kademe 1 — kademe yükseldikçe daha uzun/zengin (1: tek çan … 5: davul rulolu fanfar)"
+    },
+    "gift2": {
+      "category": "celebrate",
+      "variants": [
+        "gift-2.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 600,
+      "maxPerMinute": 24,
+      "pitchJitter": 0,
+      "priority": 55,
+      "duckMusic": 0,
+      "group": "hediye",
+      "durationMs": [
+        1465
+      ],
+      "lufs": -19,
+      "note": "hediye kademe 2 — kademe yükseldikçe daha uzun/zengin (1: tek çan … 5: davul rulolu fanfar)"
+    },
+    "gift3": {
+      "category": "celebrate",
+      "variants": [
+        "gift-3.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1200,
+      "maxPerMinute": 12,
+      "pitchJitter": 0,
+      "priority": 70,
+      "duckMusic": 3,
+      "group": "hediye",
+      "durationMs": [
+        1625
+      ],
+      "lufs": -18,
+      "note": "hediye kademe 3 — kademe yükseldikçe daha uzun/zengin (1: tek çan … 5: davul rulolu fanfar)"
+    },
+    "gift4": {
+      "category": "celebrate",
+      "variants": [
+        "gift-4.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 2500,
+      "maxPerMinute": 6,
+      "pitchJitter": 0,
+      "priority": 85,
+      "duckMusic": 6,
+      "group": "hediye",
+      "durationMs": [
+        2060
+      ],
+      "lufs": -17,
+      "note": "hediye kademe 4 — kademe yükseldikçe daha uzun/zengin (1: tek çan … 5: davul rulolu fanfar)"
+    },
+    "gift5": {
+      "category": "celebrate",
+      "variants": [
+        "gift-5.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 4000,
+      "maxPerMinute": 4,
+      "pitchJitter": 0,
+      "priority": 95,
+      "duckMusic": 9,
+      "group": "hediye",
+      "durationMs": [
+        3850
+      ],
+      "lufs": -15,
+      "note": "hediye kademe 5 — kademe yükseldikçe daha uzun/zengin (1: tek çan … 5: davul rulolu fanfar)"
+    },
+    "combo": {
+      "category": "ui",
+      "variants": [
+        "combo-01.ogg",
+        "combo-02.ogg"
+      ],
+      "gain": 0.8,
+      "minIntervalMs": 180,
+      "maxPerMinute": 90,
+      "pitchJitter": 0,
+      "priority": 25,
+      "duckMusic": 0,
+      "group": "combo",
+      "durationMs": [
+        40,
+        40
+      ],
+      "lufs": -22,
+      "note": "kombo tık — Phase 2: kombo sayısı arttıkça perdeyi +1 yarım ses yükselt (en çok +7), sonra sıfırla"
+    },
+    "goal": {
+      "category": "celebrate",
+      "variants": [
+        "goal.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 5000,
+      "maxPerMinute": 4,
+      "pitchJitter": 0,
+      "priority": 80,
+      "duckMusic": 6,
+      "durationMs": [
+        2305
+      ],
+      "lufs": -17,
+      "note": "beğeni hedefi doldu"
+    },
+    "rain": {
+      "category": "celebrate",
+      "variants": [
+        "rain.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 8000,
+      "maxPerMinute": 3,
+      "pitchJitter": 0,
+      "priority": 60,
+      "duckMusic": 3,
+      "durationMs": [
+        2015
+      ],
+      "lufs": -19,
+      "note": "kalp/beğeni yağmuru başladı"
+    },
+    "announce": {
+      "category": "notify",
+      "variants": [
+        "announce.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 2500,
+      "maxPerMinute": 10,
+      "pitchJitter": 0,
+      "priority": 75,
+      "duckMusic": 6,
+      "group": "duyuru",
+      "durationMs": [
+        1910
+      ],
+      "lufs": -18,
+      "note": "mahalle hoparlörü \"ding-dong\" — rol değişimi / duyuru"
+    },
+    "levelup": {
+      "category": "celebrate",
+      "variants": [
+        "levelup.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 20000,
+      "maxPerMinute": 2,
+      "pitchJitter": 0,
+      "priority": 100,
+      "duckMusic": 9,
+      "durationMs": [
+        2795
+      ],
+      "lufs": -15,
+      "note": "mahalle seviye atladı — kütüphanenin en büyük kutlaması"
+    },
+    "vote_start": {
+      "category": "notify",
+      "variants": [
+        "vote-start.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 10000,
+      "maxPerMinute": 3,
+      "pitchJitter": 0,
+      "priority": 70,
+      "duckMusic": 3,
+      "durationMs": [
+        490
+      ],
+      "lufs": -19,
+      "note": "oylama başladı"
+    },
+    "vote_tick": {
+      "category": "ui",
+      "variants": [
+        "vote-tick-01.ogg",
+        "vote-tick-02.ogg"
+      ],
+      "gain": 0.8,
+      "minIntervalMs": 800,
+      "maxPerMinute": 30,
+      "pitchJitter": 0,
+      "priority": 45,
+      "duckMusic": 0,
+      "durationMs": [
+        25,
+        20
+      ],
+      "lufs": -24,
+      "note": "geri sayım tık (son 10 sn, saniyede 1)"
+    },
+    "vote_tick_final": {
+      "category": "ui",
+      "variants": [
+        "vote-tick-final.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 800,
+      "maxPerMinute": 10,
+      "pitchJitter": 0,
+      "priority": 50,
+      "duckMusic": 0,
+      "durationMs": [
+        55
+      ],
+      "lufs": -21,
+      "note": "son 3 saniye tık (daha belirgin)"
+    },
+    "vote_result": {
+      "category": "celebrate",
+      "variants": [
+        "vote-result.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 10000,
+      "maxPerMinute": 3,
+      "pitchJitter": 0,
+      "priority": 85,
+      "duckMusic": 6,
+      "durationMs": [
+        1615
+      ],
+      "lufs": -17,
+      "note": "oylama sonucu \"ta-daa\""
+    },
+    "duel_start": {
+      "category": "notify",
+      "variants": [
+        "duel-start.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 10000,
+      "maxPerMinute": 3,
+      "pitchJitter": 0,
+      "priority": 80,
+      "duckMusic": 4,
+      "durationMs": [
+        990
+      ],
+      "lufs": -18,
+      "note": "düello başladı (ring zili)"
+    },
+    "duel_end": {
+      "category": "notify",
+      "variants": [
+        "duel-end.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 10000,
+      "maxPerMinute": 3,
+      "pitchJitter": 0,
+      "priority": 80,
+      "duckMusic": 4,
+      "durationMs": [
+        665
+      ],
+      "lufs": -18,
+      "note": "düello bitti (çift zil \"ding-ding\")"
+    },
+    "whoosh": {
+      "category": "transition",
+      "variants": [
+        "whoosh.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1500,
+      "maxPerMinute": 6,
+      "pitchJitter": 1,
+      "priority": 60,
+      "duckMusic": 0,
+      "durationMs": [
+        805
+      ],
+      "lufs": -20,
+      "note": "köşe geçişi perde kapanışı"
+    },
+    "footstep": {
+      "category": "transition",
+      "variants": [
+        "footstep-01.ogg",
+        "footstep-02.ogg",
+        "footstep-03.ogg",
+        "footstep-04.ogg",
+        "footstep-05.ogg"
+      ],
+      "gain": 0.7,
+      "minIntervalMs": 340,
+      "maxPerMinute": 120,
+      "pitchJitter": 1,
+      "priority": 30,
+      "duckMusic": 0,
+      "group": "adim",
+      "durationMs": [
+        95,
+        85,
+        80,
+        85,
+        80
+      ],
+      "lufs": -24,
+      "note": "mahalle haritasında yürüyüş (adım başına bir; varyantlar döner)"
+    },
+    "pause_on": {
+      "category": "ui",
+      "variants": [
+        "pause-on.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1000,
+      "maxPerMinute": 6,
+      "pitchJitter": 0,
+      "priority": 90,
+      "duckMusic": 0,
+      "durationMs": [
+        510
+      ],
+      "lufs": -21,
+      "note": "mola başladı"
+    },
+    "pause_off": {
+      "category": "ui",
+      "variants": [
+        "pause-off.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 1000,
+      "maxPerMinute": 6,
+      "pitchJitter": 0,
+      "priority": 90,
+      "duckMusic": 0,
+      "durationMs": [
+        511
+      ],
+      "lufs": -21,
+      "note": "mola bitti"
+    },
+    "reconnect": {
+      "category": "ui",
+      "variants": [
+        "reconnect.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 30000,
+      "maxPerMinute": 2,
+      "pitchJitter": 0,
+      "priority": 30,
+      "duckMusic": 0,
+      "durationMs": [
+        390
+      ],
+      "lufs": -22,
+      "note": "bağlantı geri geldi (yalnızca kopma > 5 sn sonrası çal)"
+    },
+    "firework": {
+      "category": "celebrate",
+      "variants": [
+        "firework-01.ogg",
+        "firework-02.ogg",
+        "firework-03.ogg"
+      ],
+      "gain": 1,
+      "minIntervalMs": 400,
+      "maxPerMinute": 20,
+      "pitchJitter": 1,
+      "priority": 50,
+      "duckMusic": 0,
+      "group": "hediye",
+      "durationMs": [
+        2315,
+        2315,
+        2315
+      ],
+      "lufs": -18,
+      "note": "havai fişek (Meydan kutlaması)"
+    }
+  },
+  "globalRules": {
+    "maxVoices": 4,
+    "maxSfxPerSecond": 3,
+    "sameFileTwiceInARow": false,
+    "duckAttackMs": 80,
+    "duckReleaseMs": 400,
+    "bypassPriority": 80,
+    "stormRequestsPerSec": 50,
+    "stormMinPriority": 30
+  },
+  "groups": {
+    "bildirim": {
+      "minGapMs": 600,
+      "maxPerMinute": 20
+    }
+  }
+}

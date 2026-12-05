@@ -1,0 +1,116 @@
+{
+  "enabled": true,
+  "capture": {
+    "source": "obs",
+    "ensureReplayBuffer": true,
+    "preRollSec": 12,
+    "postRollSec": 8,
+    "minDurationSec": 10,
+    "maxDurationSec": 30,
+    "audioTrack": 0,
+    "sampleWidth": 720,
+    "sampleHeight": 1280
+  },
+  "output": {
+    "inboxDir": "../tiktok-growth-studio/inbox",
+    "workDir": "data/clips",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 20,
+    "preset": "veryfast",
+    "loudnessLufs": -14,
+    "horizontalMode": "blur",
+    "titleSec": 2,
+    "keepWorkFiles": false
+  },
+  "rules": {
+    "cooldownSec": 90,
+    "dailyMax": 20,
+    "countFailedInDailyMax": false
+  },
+  "likeSpike": {
+    "enabled": true,
+    "multiplier": 3,
+    "minPerSec": 15,
+    "baselineMinutes": 10,
+    "warmupSec": 120,
+    "priority": 40,
+    "title": "❤️ Beğeni yağmuru!"
+  },
+  "bigGift": {
+    "enabled": true,
+    "minTier": 4,
+    "minCoins": 1000,
+    "priority": 90,
+    "title": "{emoji} {gift} geldi!",
+    "defaultEmoji": "🎁",
+    "giftLabels": {
+      "Lion": "🦁 Aslan",
+      "Universe": "🌌 Evren",
+      "TikTok Universe": "🌌 Evren",
+      "Interstellar": "🚀 Yıldızlararası",
+      "Galaxy": "🌠 Galaksi",
+      "Whale diving": "🐋 Balina",
+      "Rosa Nebula": "🌹 Bulutsu",
+      "Sports Car": "🏎️ Spor Araba",
+      "Private Jet": "✈️ Özel Jet",
+      "Leon the Kitten": "🐱 Leon",
+      "Super Chat": "💬 Super Chat",
+      "Aslan": "🦁 Aslan",
+      "Gelin Tacı": "👑 Gelin Tacı"
+    }
+  },
+  "giftBurst": {
+    "enabled": true,
+    "windowSec": 20,
+    "minGifts": 12,
+    "minCoins": 600,
+    "priority": 70,
+    "title": "🎁 Hediye yağmuru!"
+  },
+  "events": [
+    { "effect": "mahalleLevel", "type": "levelUp", "priority": 80, "title": "🏘️ Mahalle seviye atladı!" },
+    { "effect": "stageUp", "type": "monsterEvolve", "priority": 75, "title": "👾 Canavar evrimleşti!" },
+    { "effect": "monsterEvolve", "type": "monsterEvolve", "priority": 75, "title": "👾 Canavar evrimleşti!" },
+    { "effect": "evolve", "type": "monsterEvolve", "priority": 75, "title": "👾 Canavar evrimleşti!" },
+    { "effect": "yilbasiFinale", "type": "levelUp", "priority": 78, "title": "🎆 Gece yarısı havai fişek şovu!", "cooldownSec": 1800 },
+    { "effect": "macGoal", "type": "duelEnd", "priority": 72, "title": "⚽ Gooool!", "cooldownSec": 300 },
+    { "effect": "macPenaltyResult", "type": "duelEnd", "priority": 70, "title": "🥅 Penaltı anı!", "cooldownSec": 300 },
+    { "effect": "macEnd", "type": "duelEnd", "priority": 74, "title": "🏆 Sokak maçı bitti!", "cooldownSec": 600 },
+    { "effect": "guvercinBuyukUcus", "type": "likeSpike", "priority": 65, "title": "🕊️ Büyük uçuş!", "cooldownSec": 900 },
+    { "effect": "guvercinFormation", "type": "levelUp", "priority": 55, "title": "🕊️ Sürü gökte düzen kurdu!", "cooldownSec": 1200 },
+    { "effect": "bostanSenlik", "type": "levelUp", "priority": 66, "title": "🦋 Bostanda kelebek şenliği!", "cooldownSec": 900 },
+    { "effect": "bostanHasat", "type": "levelUp", "priority": 58, "title": "🧺 Mahalle bostanında hasat!", "cooldownSec": 1500 },
+    { "effect": "kurbagaKonser", "type": "levelUp", "priority": 66, "title": "🐸 Kurbağa korosundan büyük konser!", "cooldownSec": 900 },
+    { "effect": "kurbagaSarki", "type": "levelUp", "priority": 56, "title": "🎶 Koro yeni şarkıya geçti!", "cooldownSec": 1200 },
+    { "effect": "simitSenlik", "type": "levelUp", "priority": 66, "title": "🥯 Fırın şenliği!", "cooldownSec": 900 },
+    { "effect": "simitMilestone", "type": "levelUp", "priority": 58, "title": "🥯 Mahalleye simitler dağıtıldı!", "cooldownSec": 1500 }
+  ],
+  "duelEnd": {
+    "enabled": true,
+    "maxScoreGapRatio": 0.15,
+    "minTotal": 200,
+    "priority": 60,
+    "title": "⚔️ Kıl payı düello!"
+  },
+  "likeGoal": {
+    "enabled": true,
+    "minGoalIndex": 3,
+    "priority": 50,
+    "title": "🎯 Beğeni hedefi tamam!"
+  },
+  "manual": {
+    "priority": 100,
+    "title": "📸 Mahalleden bir an"
+  },
+  "caption": {
+    "includeNicks": false,
+    "template": "{title} Canlı Mahalle'de bugün böyle geçti 🏘️ {corner} #canlımahalle #tiktoklive #halay #oyun",
+    "audioLicensed": true
+  },
+  "obs": {
+    "autoFixClipAudio": false,
+    "checkEverySec": 60
+  }
+}
